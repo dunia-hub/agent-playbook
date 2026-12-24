@@ -12,7 +12,13 @@ The project is designed for builders who want to understand how agents use tools
 • Community contributed agents  
 • Setup and testing instructions  
 • Free and open model options  
-• Safety guidance for tool using agents  
+• Safety guidance for tool using agents
+
+## Technical paper
+
+The Agent Playbook began as a practical workshop series and grew into a documented collection of ten runnable agents, supported by implementation examples and tests.
+
+Read the technical paper: [Agent Playbook (Zenodo)](https://zenodo.org/records/22809224).
 
 ## Official workshop agents
 
